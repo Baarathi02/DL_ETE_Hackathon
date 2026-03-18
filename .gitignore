@@ -1,0 +1,29 @@
+# ── Large model & data files ──────────────────────────────────
+data/*.pkl
+outputs/models/*.keras
+outputs/models/*.h5
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Anaconda / virtual envs ───────────────────────────────────
+.env
+.venv
+env/
+venv/
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Streamlit secrets ─────────────────────────────────────────
+.streamlit/secrets.toml

@@ -1,0 +1,6 @@
+from_state,to_state,transfer_gwh,from_surplus,to_deficit
+Chhattisgarh,Chandigarh,0.1,-34.18,21.08
+Chhattisgarh,Sikkim,32.8,-34.18,17.65
+Chhattisgarh,Arunachal Pradesh,47.2,-34.18,13.37
+Chhattisgarh,Jammu and Kashmir,119.3,-34.18,9.16
+Chhattisgarh,Puducherry,1.3,-34.18,7.82
